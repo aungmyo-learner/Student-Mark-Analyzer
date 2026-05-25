@@ -38,15 +38,15 @@ public class Student {
 			switch (subject.getName()) {
 			case Myanmar:
 			case English:
-				if(subject.getMark() >=75)
-					return true;
+				if(subject.getMark() >=75) return true;
+				break;
 			case Mathemathicsm:
 			case Chemistry:
 			case Physics:
 			case Biology:
 			case Ecology:
-				if(subject.getMark() >=80)
-					return true;
+				if(subject.getMark() >=80) return true;
+				break;
 			}
 		}
 		return false;
